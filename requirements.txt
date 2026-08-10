@@ -1,0 +1,8 @@
+customtkinter>=5.2.0
+Pillow>=10.0.0
+numpy>=1.24.0
+PyMuPDF>=1.24.0
+
+# Tùy chọn - chỉ cần nếu dùng chế độ "AI - ảnh bất kỳ" ở tab Xóa phông ảnh:
+# rembg>=2.0.50
+# onnxruntime>=1.16.0
