@@ -27,7 +27,7 @@ rồi lưu ra file PDF mới:
 
 ## 1. Cài đặt
 
-Yêu cầu: Python 3.9+ (tải tại https://python.org, nhớ tick "Add to PATH" lúc cài).
+Yêu cầu: Python 3.9+ (tải tại https://python.org).
 
 Mở terminal / cmd tại thư mục project, chạy:
 
